@@ -1,0 +1,9 @@
+runs/
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+*.so
+*.zip
