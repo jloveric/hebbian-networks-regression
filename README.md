@@ -1,5 +1,7 @@
 # Reproducing the Hebbian regression experiments
 
+This repository implements the experiments from [Supervised Hebbian Class Networks: Regression Without Backpropagation](https://arxiv.org/abs/2612.01030) (arXiv:2612.01030, 2026).
+
 Run these commands from the repository root. The curve fit uses NumPy. The two image experiments use the Mojo kernels in [hebbian_fit/_hebbian_gpu.mojo](hebbian_fit/_hebbian_gpu.mojo). The published runs used Python 3.12 and an NVIDIA RTX 5070 Laptop GPU.
 
 ```bash
