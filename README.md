@@ -1,4 +1,4 @@
-# Reproducing the Hebbian regression experiments
+# Supervised Hebbian Class Networks: Regression Without Backpropagation
 
 This repository implements the experiments from [Supervised Hebbian Class Networks: Regression Without Backpropagation](https://arxiv.org/abs/2612.01030) (arXiv:2612.01030, 2026).
 
